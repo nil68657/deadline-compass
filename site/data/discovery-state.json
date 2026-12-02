@@ -1,10 +1,6 @@
 {
-  "last_scan_at": "2026-11-30T20:14:34Z",
+  "last_scan_at": "2026-12-02T04:28:33Z",
   "quarantine": [
-    {
-      "count": 1,
-      "reason": "conflict"
-    },
     {
       "count": 3,
       "reason": "past-only"
@@ -13,11 +9,11 @@
   "schema_version": 1,
   "sources": [
     {
-      "candidates": 5,
+      "candidates": 4,
       "error": "",
       "id": "openreview-active-venues",
-      "last_attempt_at": "2026-11-30T20:14:34Z",
-      "last_success_at": "2026-11-30T20:14:34Z",
+      "last_attempt_at": "2026-12-02T04:28:33Z",
+      "last_success_at": "2026-12-02T04:28:33Z",
       "name": "OpenReview active venues",
       "requests": 12,
       "status": "ok"
@@ -26,8 +22,8 @@
       "candidates": 0,
       "error": "",
       "id": "developers-events-cfps",
-      "last_attempt_at": "2026-11-30T20:14:34Z",
-      "last_success_at": "2026-11-30T20:14:34Z",
+      "last_attempt_at": "2026-12-02T04:28:33Z",
+      "last_success_at": "2026-12-02T04:28:33Z",
       "name": "developers.events CFP feed",
       "requests": 1,
       "status": "ok"
@@ -36,8 +32,8 @@
       "candidates": 26,
       "error": "",
       "id": "confs-tech",
-      "last_attempt_at": "2026-11-30T20:14:34Z",
-      "last_success_at": "2026-11-30T20:14:34Z",
+      "last_attempt_at": "2026-12-02T04:28:33Z",
+      "last_success_at": "2026-12-02T04:28:33Z",
       "name": "confs.tech conference data",
       "requests": 12,
       "status": "ok"
@@ -46,8 +42,8 @@
       "candidates": 14,
       "error": "",
       "id": "hackclub-hackathons",
-      "last_attempt_at": "2026-11-30T20:14:34Z",
-      "last_success_at": "2026-11-30T20:14:34Z",
+      "last_attempt_at": "2026-12-02T04:28:33Z",
+      "last_success_at": "2026-12-02T04:28:33Z",
       "name": "Hack Club Hackathons",
       "requests": 1,
       "status": "ok"
@@ -55,9 +51,9 @@
   ],
   "summary": {
     "added": 1,
-    "candidates_seen": 45,
+    "candidates_seen": 44,
     "duplicates": 40,
-    "quarantined": 4,
+    "quarantined": 3,
     "sources_attempted": 4,
     "sources_succeeded": 4,
     "updated": 37
