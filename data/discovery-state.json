@@ -1,19 +1,19 @@
 {
-  "last_scan_at": "2026-12-05T16:22:12Z",
+  "last_scan_at": "2026-12-06T16:22:46Z",
   "quarantine": [
     {
-      "count": 2,
+      "count": 4,
       "reason": "past-only"
     }
   ],
   "schema_version": 1,
   "sources": [
     {
-      "candidates": 6,
+      "candidates": 7,
       "error": "",
       "id": "openreview-active-venues",
-      "last_attempt_at": "2026-12-05T16:22:12Z",
-      "last_success_at": "2026-12-05T16:22:12Z",
+      "last_attempt_at": "2026-12-06T16:22:46Z",
+      "last_success_at": "2026-12-06T16:22:46Z",
       "name": "OpenReview active venues",
       "requests": 12,
       "status": "ok"
@@ -22,8 +22,8 @@
       "candidates": 0,
       "error": "",
       "id": "developers-events-cfps",
-      "last_attempt_at": "2026-12-05T16:22:12Z",
-      "last_success_at": "2026-12-05T16:22:12Z",
+      "last_attempt_at": "2026-12-06T16:22:46Z",
+      "last_success_at": "2026-12-06T16:22:46Z",
       "name": "developers.events CFP feed",
       "requests": 1,
       "status": "ok"
@@ -32,8 +32,8 @@
       "candidates": 23,
       "error": "",
       "id": "confs-tech",
-      "last_attempt_at": "2026-12-05T16:22:12Z",
-      "last_success_at": "2026-12-05T16:22:12Z",
+      "last_attempt_at": "2026-12-06T16:22:46Z",
+      "last_success_at": "2026-12-06T16:22:46Z",
       "name": "confs.tech conference data",
       "requests": 12,
       "status": "ok"
@@ -42,7 +42,7 @@
       "candidates": 0,
       "error": "Fetch failed after 2 attempts: The read operation timed out",
       "id": "hackclub-hackathons",
-      "last_attempt_at": "2026-12-05T16:22:12Z",
+      "last_attempt_at": "2026-12-06T16:22:46Z",
       "last_success_at": "2026-12-04T15:57:46Z",
       "name": "Hack Club Hackathons",
       "requests": 1,
@@ -51,11 +51,11 @@
   ],
   "summary": {
     "added": 2,
-    "candidates_seen": 29,
-    "duplicates": 25,
-    "quarantined": 2,
+    "candidates_seen": 30,
+    "duplicates": 24,
+    "quarantined": 4,
     "sources_attempted": 4,
     "sources_succeeded": 3,
-    "updated": 23
+    "updated": 22
   }
 }
