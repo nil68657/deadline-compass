@@ -1,6 +1,6 @@
 {
   "coverage_notice": "Curated index, not exhaustive coverage. Always confirm dates, times, eligibility, and submission rules on the linked source.",
-  "event_count": 736,
+  "event_count": 739,
   "events": [
     {
       "acronym": "AMTSO",
@@ -160,7 +160,7 @@
       "discovery": {
         "discovered_at": "2026-10-07T14:30:39Z",
         "external_id": "ae15dc5e57311c29",
-        "last_seen_at": "2026-12-06T16:22:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -342,7 +342,7 @@
       "discovery": {
         "discovered_at": "2026-10-15T12:39:35Z",
         "external_id": "a14da0673d2463bc",
-        "last_seen_at": "2026-12-06T16:22:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -704,7 +704,7 @@
       "discovery": {
         "discovered_at": "2026-10-15T12:39:35Z",
         "external_id": "662ecda552296622",
-        "last_seen_at": "2026-12-06T16:22:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -1647,7 +1647,7 @@
       "discovery": {
         "discovered_at": "2026-10-15T12:39:35Z",
         "external_id": "e4ebaa9baa974f78",
-        "last_seen_at": "2026-12-06T16:22:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -1776,7 +1776,7 @@
       "discovery": {
         "discovered_at": "2026-10-29T14:20:04Z",
         "external_id": "64d686e1c3b0c998",
-        "last_seen_at": "2026-12-06T16:22:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -4006,7 +4006,7 @@
       "discovery": {
         "discovered_at": "2026-10-29T14:20:04Z",
         "external_id": "df6e13eedaedc93e",
-        "last_seen_at": "2026-12-06T16:22:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -5971,7 +5971,7 @@
       "discovery": {
         "discovered_at": "2026-10-07T14:30:39Z",
         "external_id": "bf3204105b7bf849",
-        "last_seen_at": "2026-12-06T16:22:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -7284,7 +7284,7 @@
       "discovery": {
         "discovered_at": "2026-10-16T12:25:34Z",
         "external_id": "2d2beb101f61e1e9",
-        "last_seen_at": "2026-12-06T16:22:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -9376,7 +9376,7 @@
       "discovery": {
         "discovered_at": "2026-10-16T12:25:34Z",
         "external_id": "7c8faa8b12983ba4",
-        "last_seen_at": "2026-12-06T16:22:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -10333,7 +10333,7 @@
       "discovery": {
         "discovered_at": "2026-10-30T14:08:59Z",
         "external_id": "1ddcbbcc385312b1",
-        "last_seen_at": "2026-12-06T16:22:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -23894,7 +23894,7 @@
       "discovery": {
         "discovered_at": "2026-10-29T14:20:04Z",
         "external_id": "a6d5944f8f349c65",
-        "last_seen_at": "2026-12-06T16:22:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -24137,7 +24137,7 @@
       "discovery": {
         "discovered_at": "2026-10-07T14:30:39Z",
         "external_id": "544f7a784b49a8b5",
-        "last_seen_at": "2026-12-06T16:22:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -24177,7 +24177,7 @@
       "discovery": {
         "discovered_at": "2026-11-04T15:26:07Z",
         "external_id": "rD1IRd",
-        "last_seen_at": "2026-12-04T15:57:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -24369,7 +24369,7 @@
       "discovery": {
         "discovered_at": "2026-10-21T22:49:03Z",
         "external_id": "a05544d6ff211151",
-        "last_seen_at": "2026-12-06T16:22:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -24409,7 +24409,7 @@
       "discovery": {
         "discovered_at": "2026-10-16T12:25:34Z",
         "external_id": "fc40dadc80b80e3f",
-        "last_seen_at": "2026-12-06T16:22:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -24449,7 +24449,7 @@
       "discovery": {
         "discovered_at": "2026-10-29T14:20:04Z",
         "external_id": "3J5INY",
-        "last_seen_at": "2026-12-04T15:57:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -24681,7 +24681,7 @@
       "discovery": {
         "discovered_at": "2026-11-11T15:12:30Z",
         "external_id": "r2RIWj",
-        "last_seen_at": "2026-12-04T15:57:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -24721,7 +24721,7 @@
       "discovery": {
         "discovered_at": "2026-11-12T15:58:41Z",
         "external_id": "01xIOo",
-        "last_seen_at": "2026-12-04T15:57:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -24882,7 +24882,7 @@
       "discovery": {
         "discovered_at": "2026-10-04T13:11:58Z",
         "external_id": "rjZIxn",
-        "last_seen_at": "2026-12-04T15:57:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -25108,7 +25108,7 @@
       "discovery": {
         "discovered_at": "2026-10-29T14:20:04Z",
         "external_id": "dd1727942fc05f7d",
-        "last_seen_at": "2026-12-06T16:22:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -25171,6 +25171,46 @@
       ]
     },
     {
+      "acronym": "EACL",
+      "categories": [
+        "Systems & cloud"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-12-07T20:46:06Z",
+        "external_id": "eacl.org/EACL/2027/Demo",
+        "last_seen_at": "2026-12-07T20:46:06Z",
+        "source_id": "openreview-active-venues",
+        "source_name": "OpenReview active venues",
+        "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
+      },
+      "edition": "2027",
+      "event_end": "2027-03-08",
+      "event_start": "2027-03-08",
+      "event_type": "Academic conference",
+      "id": "discovered-eacl-2027-31c61c0d16",
+      "indexing": "",
+      "location": "Athens, Greece",
+      "mode": "In person",
+      "name": "EACL 2027 System Demonstrations Track",
+      "organization": "OpenReview venue chairs",
+      "organization_group": "OpenReview",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://2027.eacl.org/",
+      "topics": [
+        "Peer-reviewed research"
+      ]
+    },
+    {
       "acronym": "EarthHacks",
       "categories": [
         "Open source & community"
@@ -25188,7 +25228,7 @@
       "discovery": {
         "discovered_at": "2026-11-14T14:09:12Z",
         "external_id": "pmyIlv",
-        "last_seen_at": "2026-12-04T15:57:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -25766,7 +25806,7 @@
       "discovery": {
         "discovered_at": "2026-10-10T13:42:25Z",
         "external_id": "0VqIzx",
-        "last_seen_at": "2026-12-04T15:57:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -27003,7 +27043,7 @@
       "discovery": {
         "discovered_at": "2026-10-30T14:08:59Z",
         "external_id": "8c693d0461dc3b45",
-        "last_seen_at": "2026-12-06T16:22:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -27084,7 +27124,7 @@
       "discovery": {
         "discovered_at": "2026-10-24T12:00:32Z",
         "external_id": "0xoIzo",
-        "last_seen_at": "2026-12-04T15:57:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -27566,7 +27606,7 @@
       "discovery": {
         "discovered_at": "2026-12-04T15:57:46Z",
         "external_id": "3kjIky",
-        "last_seen_at": "2026-12-04T15:57:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -27799,7 +27839,7 @@
       "discovery": {
         "discovered_at": "2026-10-30T14:08:59Z",
         "external_id": "3aDIGP",
-        "last_seen_at": "2026-12-04T15:57:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -27912,7 +27952,7 @@
       "discovery": {
         "discovered_at": "2026-10-05T16:00:49Z",
         "external_id": "r2RIVj",
-        "last_seen_at": "2026-12-04T15:57:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -27952,7 +27992,7 @@
       "discovery": {
         "discovered_at": "2026-10-04T13:11:58Z",
         "external_id": "0n1IKx",
-        "last_seen_at": "2026-12-04T15:57:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -28124,7 +28164,7 @@
       "discovery": {
         "discovered_at": "2026-11-09T17:29:39Z",
         "external_id": "684432e88ef5436c",
-        "last_seen_at": "2026-12-06T16:22:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -28164,7 +28204,7 @@
       "discovery": {
         "discovered_at": "2026-10-05T16:00:49Z",
         "external_id": "r5KIJ4",
-        "last_seen_at": "2026-12-04T15:57:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -28525,7 +28565,7 @@
       "discovery": {
         "discovered_at": "2026-10-29T14:20:04Z",
         "external_id": "58d203bf8a7e5dcd",
-        "last_seen_at": "2026-12-06T16:22:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -28685,7 +28725,7 @@
       "discovery": {
         "discovered_at": "2026-12-04T15:57:46Z",
         "external_id": "pMkIJX",
-        "last_seen_at": "2026-12-04T15:57:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -28958,7 +28998,7 @@
       "discovery": {
         "discovered_at": "2026-10-05T16:00:49Z",
         "external_id": "3X9ILN",
-        "last_seen_at": "2026-12-04T15:57:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -29421,6 +29461,46 @@
       ]
     },
     {
+      "acronym": "MM4SG",
+      "categories": [
+        "Other"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-12-07T20:46:06Z",
+        "external_id": "ACM.org/TheWebConf/2027/Workshop/MM4SG",
+        "last_seen_at": "2026-12-07T20:46:06Z",
+        "source_id": "openreview-active-venues",
+        "source_name": "OpenReview active venues",
+        "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
+      },
+      "edition": "2027",
+      "event_end": "2027-05-10",
+      "event_start": "2027-05-10",
+      "event_type": "Academic conference",
+      "id": "discovered-mm4sg-2027-675e13a63a",
+      "indexing": "",
+      "location": "Dublin, Ireland",
+      "mode": "In person",
+      "name": "The Fifth Workshop on Multimodal Content Analysis for Social Good (MM4SG 2027)",
+      "organization": "OpenReview venue chairs",
+      "organization_group": "OpenReview",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://mm4sg.github.io/",
+      "topics": [
+        "Peer-reviewed research"
+      ]
+    },
+    {
       "acronym": "ISCL",
       "categories": [
         "Other"
@@ -29496,6 +29576,47 @@
       "organization_group": "OpenReview",
       "source_basis": "Published via a secondary index",
       "source_url": "https://mathai-2026.github.io/",
+      "topics": [
+        "Peer-reviewed research"
+      ]
+    },
+    {
+      "acronym": "GenAI",
+      "categories": [
+        "Programming languages",
+        "Systems & cloud"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-12-07T20:46:06Z",
+        "external_id": "NeurIPS.cc/2026/Workshop/GenAI4Health_Position_Paper_Track",
+        "last_seen_at": "2026-12-07T20:46:06Z",
+        "source_id": "openreview-active-venues",
+        "source_name": "OpenReview active venues",
+        "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
+      },
+      "edition": "2026",
+      "event_end": "2026-12-11",
+      "event_start": "2026-12-11",
+      "event_type": "Academic conference",
+      "id": "discovered-genai-2026-4793c8d65f",
+      "indexing": "",
+      "location": "Sydney, Australia",
+      "mode": "In person",
+      "name": "The Third Workshop on GenAI for Health: Agentic Systems, Clinical Trust, and Future Potential - Position Paper Track",
+      "organization": "OpenReview venue chairs",
+      "organization_group": "OpenReview",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://genai4health.github.io/",
       "topics": [
         "Peer-reviewed research"
       ]
@@ -30071,7 +30192,7 @@
       "discovery": {
         "discovered_at": "2026-11-17T16:53:33Z",
         "external_id": "f1aa65fcc34f8a52",
-        "last_seen_at": "2026-12-06T16:22:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -30151,7 +30272,7 @@
       "discovery": {
         "discovered_at": "2026-10-21T22:49:03Z",
         "external_id": "37f015965fbddcf0",
-        "last_seen_at": "2026-12-06T16:22:46Z",
+        "last_seen_at": "2026-12-07T20:46:06Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
