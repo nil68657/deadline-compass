@@ -1,23 +1,23 @@
 {
-  "last_scan_at": "2026-12-12T23:06:06Z",
+  "last_scan_at": "2026-12-13T22:51:36Z",
   "quarantine": [
     {
       "count": 1,
       "reason": "conflict"
     },
     {
-      "count": 5,
+      "count": 6,
       "reason": "past-only"
     }
   ],
   "schema_version": 1,
   "sources": [
     {
-      "candidates": 7,
+      "candidates": 9,
       "error": "",
       "id": "openreview-active-venues",
-      "last_attempt_at": "2026-12-12T23:06:06Z",
-      "last_success_at": "2026-12-12T23:06:06Z",
+      "last_attempt_at": "2026-12-13T22:51:36Z",
+      "last_success_at": "2026-12-13T22:51:36Z",
       "name": "OpenReview active venues",
       "requests": 12,
       "status": "ok"
@@ -26,8 +26,8 @@
       "candidates": 0,
       "error": "",
       "id": "developers-events-cfps",
-      "last_attempt_at": "2026-12-12T23:06:06Z",
-      "last_success_at": "2026-12-12T23:06:06Z",
+      "last_attempt_at": "2026-12-13T22:51:36Z",
+      "last_success_at": "2026-12-13T22:51:36Z",
       "name": "developers.events CFP feed",
       "requests": 1,
       "status": "ok"
@@ -36,30 +36,30 @@
       "candidates": 19,
       "error": "",
       "id": "confs-tech",
-      "last_attempt_at": "2026-12-12T23:06:06Z",
-      "last_success_at": "2026-12-12T23:06:06Z",
+      "last_attempt_at": "2026-12-13T22:51:36Z",
+      "last_success_at": "2026-12-13T22:51:36Z",
       "name": "confs.tech conference data",
       "requests": 12,
       "status": "ok"
     },
     {
-      "candidates": 15,
+      "candidates": 14,
       "error": "",
       "id": "hackclub-hackathons",
-      "last_attempt_at": "2026-12-12T23:06:06Z",
-      "last_success_at": "2026-12-12T23:06:06Z",
+      "last_attempt_at": "2026-12-13T22:51:36Z",
+      "last_success_at": "2026-12-13T22:51:36Z",
       "name": "Hack Club Hackathons",
       "requests": 1,
       "status": "ok"
     }
   ],
   "summary": {
-    "added": 0,
-    "candidates_seen": 41,
-    "duplicates": 35,
-    "quarantined": 6,
+    "added": 2,
+    "candidates_seen": 42,
+    "duplicates": 33,
+    "quarantined": 7,
     "sources_attempted": 4,
     "sources_succeeded": 4,
-    "updated": 33
+    "updated": 31
   }
 }
