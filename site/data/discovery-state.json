@@ -1,5 +1,5 @@
 {
-  "last_scan_at": "2026-12-21T16:52:12Z",
+  "last_scan_at": "2026-12-22T14:59:37Z",
   "quarantine": [
     {
       "count": 4,
@@ -9,11 +9,11 @@
   "schema_version": 1,
   "sources": [
     {
-      "candidates": 10,
+      "candidates": 9,
       "error": "",
       "id": "openreview-active-venues",
-      "last_attempt_at": "2026-12-21T16:52:12Z",
-      "last_success_at": "2026-12-21T16:52:12Z",
+      "last_attempt_at": "2026-12-22T14:59:37Z",
+      "last_success_at": "2026-12-22T14:59:37Z",
       "name": "OpenReview active venues",
       "requests": 12,
       "status": "ok"
@@ -22,8 +22,8 @@
       "candidates": 0,
       "error": "",
       "id": "developers-events-cfps",
-      "last_attempt_at": "2026-12-21T16:52:12Z",
-      "last_success_at": "2026-12-21T16:52:12Z",
+      "last_attempt_at": "2026-12-22T14:59:37Z",
+      "last_success_at": "2026-12-22T14:59:37Z",
       "name": "developers.events CFP feed",
       "requests": 1,
       "status": "ok"
@@ -32,30 +32,30 @@
       "candidates": 17,
       "error": "",
       "id": "confs-tech",
-      "last_attempt_at": "2026-12-21T16:52:12Z",
-      "last_success_at": "2026-12-21T16:52:12Z",
+      "last_attempt_at": "2026-12-22T14:59:37Z",
+      "last_success_at": "2026-12-22T14:59:37Z",
       "name": "confs.tech conference data",
       "requests": 12,
       "status": "ok"
     },
     {
-      "candidates": 14,
+      "candidates": 13,
       "error": "",
       "id": "hackclub-hackathons",
-      "last_attempt_at": "2026-12-21T16:52:12Z",
-      "last_success_at": "2026-12-21T16:52:12Z",
+      "last_attempt_at": "2026-12-22T14:59:37Z",
+      "last_success_at": "2026-12-22T14:59:37Z",
       "name": "Hack Club Hackathons",
       "requests": 1,
       "status": "ok"
     }
   ],
   "summary": {
-    "added": 2,
-    "candidates_seen": 41,
-    "duplicates": 35,
+    "added": 3,
+    "candidates_seen": 39,
+    "duplicates": 32,
     "quarantined": 4,
     "sources_attempted": 4,
     "sources_succeeded": 4,
-    "updated": 31
+    "updated": 29
   }
 }
