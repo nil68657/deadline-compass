@@ -1,6 +1,6 @@
 {
   "coverage_notice": "Curated index, not exhaustive coverage. Always confirm dates, times, eligibility, and submission rules on the linked source.",
-  "event_count": 955,
+  "event_count": 956,
   "events": [
     {
       "acronym": "AMTSO",
@@ -32415,7 +32415,7 @@
       "discovery": {
         "discovered_at": "2026-12-24T14:51:07Z",
         "external_id": "KDD.org/2027/AI4Sciences_Track_Cycle_2",
-        "last_seen_at": "2026-12-25T14:46:55Z",
+        "last_seen_at": "2026-12-26T14:11:00Z",
         "source_id": "openreview-active-venues",
         "source_name": "OpenReview active venues",
         "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
@@ -32575,7 +32575,7 @@
       "discovery": {
         "discovered_at": "2026-12-19T13:14:31Z",
         "external_id": "ACM.org/TheWebConf/2027/Workshop/AccessAgent",
-        "last_seen_at": "2026-12-22T14:59:37Z",
+        "last_seen_at": "2026-12-26T14:11:00Z",
         "source_id": "openreview-active-venues",
         "source_name": "OpenReview active venues",
         "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
@@ -33082,7 +33082,7 @@
       "discovery": {
         "discovered_at": "2026-11-04T15:26:07Z",
         "external_id": "rD1IRd",
-        "last_seen_at": "2026-12-25T14:46:55Z",
+        "last_seen_at": "2026-12-26T14:11:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -33394,7 +33394,7 @@
       "discovery": {
         "discovered_at": "2026-10-29T14:20:04Z",
         "external_id": "3J5INY",
-        "last_seen_at": "2026-12-25T14:46:55Z",
+        "last_seen_at": "2026-12-26T14:11:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -33626,7 +33626,7 @@
       "discovery": {
         "discovered_at": "2026-11-11T15:12:30Z",
         "external_id": "r2RIWj",
-        "last_seen_at": "2026-12-25T14:46:55Z",
+        "last_seen_at": "2026-12-26T14:11:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -33666,7 +33666,7 @@
       "discovery": {
         "discovered_at": "2026-11-12T15:58:41Z",
         "external_id": "01xIOo",
-        "last_seen_at": "2026-12-25T14:46:55Z",
+        "last_seen_at": "2026-12-26T14:11:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -34173,7 +34173,7 @@
       "discovery": {
         "discovered_at": "2026-11-14T14:09:12Z",
         "external_id": "pmyIlv",
-        "last_seen_at": "2026-12-25T14:46:55Z",
+        "last_seen_at": "2026-12-26T14:11:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -34445,7 +34445,7 @@
       "discovery": {
         "discovered_at": "2026-12-24T14:51:07Z",
         "external_id": "r9bIny",
-        "last_seen_at": "2026-12-25T14:46:55Z",
+        "last_seen_at": "2026-12-26T14:11:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -34717,7 +34717,7 @@
       "discovery": {
         "discovered_at": "2026-12-09T22:27:08Z",
         "external_id": "34dIqD",
-        "last_seen_at": "2026-12-25T14:46:55Z",
+        "last_seen_at": "2026-12-26T14:11:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -34911,7 +34911,7 @@
       "discovery": {
         "discovered_at": "2026-12-24T14:51:07Z",
         "external_id": "0qnILd",
-        "last_seen_at": "2026-12-25T14:46:55Z",
+        "last_seen_at": "2026-12-26T14:11:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -36349,7 +36349,7 @@
       "discovery": {
         "discovered_at": "2026-10-24T12:00:32Z",
         "external_id": "0xoIzo",
-        "last_seen_at": "2026-12-25T14:46:55Z",
+        "last_seen_at": "2026-12-26T14:11:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -36871,7 +36871,7 @@
       "discovery": {
         "discovered_at": "2026-12-04T15:57:46Z",
         "external_id": "3kjIky",
-        "last_seen_at": "2026-12-25T14:46:55Z",
+        "last_seen_at": "2026-12-26T14:11:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -37144,7 +37144,7 @@
       "discovery": {
         "discovered_at": "2026-10-30T14:08:59Z",
         "external_id": "3aDIGP",
-        "last_seen_at": "2026-12-25T14:46:55Z",
+        "last_seen_at": "2026-12-26T14:11:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -37184,7 +37184,7 @@
       "discovery": {
         "discovered_at": "2026-12-23T14:53:31Z",
         "external_id": "aclweb.org/ACL/2027/Workshop/ParaCL_ARR_Commitment",
-        "last_seen_at": "2026-12-24T14:51:07Z",
+        "last_seen_at": "2026-12-26T14:11:00Z",
         "source_id": "openreview-active-venues",
         "source_name": "OpenReview active venues",
         "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
@@ -37297,7 +37297,7 @@
       "discovery": {
         "discovered_at": "2026-10-05T16:00:49Z",
         "external_id": "r2RIVj",
-        "last_seen_at": "2026-12-25T14:46:55Z",
+        "last_seen_at": "2026-12-26T14:11:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -37612,6 +37612,46 @@
       ]
     },
     {
+      "acronym": "ROSR",
+      "categories": [
+        "Systems & cloud"
+      ],
+      "confidence": "announced",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [],
+        "notification": "",
+        "paper": "",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "discovery": {
+        "discovered_at": "2026-12-26T14:11:00Z",
+        "external_id": "ROSRM/2027/Conference",
+        "last_seen_at": "2026-12-26T14:11:00Z",
+        "source_id": "openreview-active-venues",
+        "source_name": "OpenReview active venues",
+        "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
+      },
+      "edition": "2027",
+      "event_end": "2027-04-01",
+      "event_start": "2027-04-01",
+      "event_type": "Academic conference",
+      "id": "discovered-rosr-2027-56b3353e54",
+      "indexing": "",
+      "location": "Moscow, Russian Federation",
+      "mode": "In person",
+      "name": "Second Robot Operating System Research Meetup",
+      "organization": "OpenReview venue chairs",
+      "organization_group": "OpenReview",
+      "source_basis": "Published via a secondary index",
+      "source_url": "https://rosmeetup.ru/science-eng",
+      "topics": [
+        "Peer-reviewed research"
+      ]
+    },
+    {
       "acronym": "SemEval2027",
       "categories": [
         "Other"
@@ -37709,7 +37749,7 @@
       "discovery": {
         "discovered_at": "2026-10-05T16:00:49Z",
         "external_id": "r5KIJ4",
-        "last_seen_at": "2026-12-25T14:46:55Z",
+        "last_seen_at": "2026-12-26T14:11:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -38350,7 +38390,7 @@
       "discovery": {
         "discovered_at": "2026-12-04T15:57:46Z",
         "external_id": "pMkIJX",
-        "last_seen_at": "2026-12-25T14:46:55Z",
+        "last_seen_at": "2026-12-26T14:11:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -38623,7 +38663,7 @@
       "discovery": {
         "discovered_at": "2026-10-05T16:00:49Z",
         "external_id": "3X9ILN",
-        "last_seen_at": "2026-12-25T14:46:55Z",
+        "last_seen_at": "2026-12-26T14:11:00Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -39583,7 +39623,7 @@
       "discovery": {
         "discovered_at": "2026-12-22T14:59:37Z",
         "external_id": "coling-iccl.org/COLING/2027/Workshop/LaMoS",
-        "last_seen_at": "2026-12-23T14:53:31Z",
+        "last_seen_at": "2026-12-26T14:11:00Z",
         "source_id": "openreview-active-venues",
         "source_name": "OpenReview active venues",
         "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
