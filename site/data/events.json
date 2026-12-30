@@ -35336,7 +35336,7 @@
       "discovery": {
         "discovered_at": "2026-12-29T15:47:04Z",
         "external_id": "IEEE.org/EMBS/NER/2027/Abstracts",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-30T15:11:23Z",
         "source_id": "openreview-active-venues",
         "source_name": "OpenReview active venues",
         "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
@@ -37669,7 +37669,7 @@
       "discovery": {
         "discovered_at": "2026-12-21T16:52:12Z",
         "external_id": "ACM.org/TheWebConf/2027/Workshop/ATLAS",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-30T15:11:23Z",
         "source_id": "openreview-active-venues",
         "source_name": "OpenReview active venues",
         "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
@@ -37989,7 +37989,7 @@
       "discovery": {
         "discovered_at": "2026-12-22T14:59:37Z",
         "external_id": "aclweb.org/ACL/2027/Workshop/SIGHAN",
-        "last_seen_at": "2026-12-22T14:59:37Z",
+        "last_seen_at": "2026-12-30T15:11:23Z",
         "source_id": "openreview-active-venues",
         "source_name": "OpenReview active venues",
         "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
@@ -39303,7 +39303,7 @@
       "discovery": {
         "discovered_at": "2026-12-16T02:56:46Z",
         "external_id": "coling-iccl.org/COLING/2027/Workshop/NLP4Ecology",
-        "last_seen_at": "2026-12-17T14:22:02Z",
+        "last_seen_at": "2026-12-30T15:11:23Z",
         "source_id": "openreview-active-venues",
         "source_name": "OpenReview active venues",
         "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
