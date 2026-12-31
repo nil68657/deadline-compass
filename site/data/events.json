@@ -1,6 +1,6 @@
 {
   "coverage_notice": "Curated index, not exhaustive coverage. Always confirm dates, times, eligibility, and submission rules on the linked source.",
-  "event_count": 1043,
+  "event_count": 1072,
   "events": [
     {
       "acronym": "AMTSO",
@@ -1606,7 +1606,7 @@
       "discovery": {
         "discovered_at": "2026-10-15T12:39:35Z",
         "external_id": "e4ebaa9baa974f78",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -1697,7 +1697,7 @@
       "discovery": {
         "discovered_at": "2026-10-29T14:20:04Z",
         "external_id": "64d686e1c3b0c998",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -1967,7 +1967,7 @@
       "discovery": {
         "discovered_at": "2026-10-29T14:20:04Z",
         "external_id": "df6e13eedaedc93e",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -2102,7 +2102,7 @@
       "discovery": {
         "discovered_at": "2026-10-07T14:30:39Z",
         "external_id": "bf3204105b7bf849",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -2147,7 +2147,7 @@
       "discovery": {
         "discovered_at": "2026-10-16T12:25:34Z",
         "external_id": "2d2beb101f61e1e9",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -2358,7 +2358,7 @@
       "event_type": "Open-source meetup",
       "id": "datasat-croatia-2027",
       "indexing": "",
-      "location": "Zagreb, Croatia",
+      "location": "Hotel International, Zagreb, Croatia",
       "mode": "In person",
       "name": "Data Saturday Croatia 2027",
       "organization": "Data Saturdays",
@@ -2515,7 +2515,7 @@
       "event_type": "Industry conference",
       "id": "sqlday-2027",
       "indexing": "",
-      "location": "Centennial Hall, Wrocław, Poland",
+      "location": "Wrocław, Poland",
       "mode": "In person",
       "name": "SQLDay",
       "organization": "Data Community Poland",
@@ -2594,7 +2594,7 @@
       "event_type": "Academic conference",
       "id": "aionhpc-2027",
       "indexing": "ACM DL (planned), DBLP",
-      "location": "Singapore (Supercomputing Asia 2027)",
+      "location": "Singapore (SCA 2027)",
       "mode": "In person",
       "name": "AI on HPC: Performance Engineering, Challenges and Opportunities (SCA27 workshop)",
       "organization": "SupercomputingAsia (SCA27)",
@@ -2757,7 +2757,7 @@
       "event_type": "Academic conference",
       "id": "sigmetrics-2027",
       "indexing": "Scopus, DBLP, Scholar",
-      "location": "Atlanta, GA, USA (FCRC)",
+      "location": "Atlanta, GA, USA (FCRC 2027)",
       "mode": "In person",
       "name": "ACM SIGMETRICS International Conference on Measurement and Modeling of Computer Systems",
       "organization": "ACM",
@@ -2872,7 +2872,7 @@
       "event_type": "Academic conference",
       "id": "gmllm-2027",
       "indexing": "ACM Digital Library (The Web Conference 2027 companion proceedings)",
-      "location": "Dublin, Ireland",
+      "location": "Dublin, Ireland (TheWebConf 2027)",
       "mode": "In person",
       "name": "Frontiers in Graph Machine Learning for the Large Model Era",
       "organization": "ACM The Web Conference 2027 workshop",
@@ -3130,7 +3130,7 @@
             "kind": "Paper"
           }
         ],
-        "notification": "",
+        "notification": "2027-02-01",
         "paper": "2027-01-04",
         "precision": "date",
         "timezone": "AoE"
@@ -3141,7 +3141,7 @@
       "event_type": "Academic conference",
       "id": "fl-fm-thewebconf-2027",
       "indexing": "",
-      "location": "Dublin, Ireland",
+      "location": "Dublin, Ireland (TheWebConf 2027)",
       "mode": "In person",
       "name": "International Workshop on Federated Foundation Models for the Web (at The Web Conference 2027)",
       "organization": "ACM Web Conference",
@@ -3171,7 +3171,7 @@
             "kind": "Paper"
           }
         ],
-        "notification": "2027-01-26",
+        "notification": "",
         "paper": "2027-01-04",
         "precision": "date",
         "timezone": "See source"
@@ -3194,6 +3194,49 @@
         "Lucene",
         "vector search",
         "observability"
+      ]
+    },
+    {
+      "acronym": "OpenShellCon EU",
+      "categories": [
+        "AI & machine learning",
+        "Open source & community",
+        "Systems & cloud"
+      ],
+      "confidence": "verified",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-01-04",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "",
+        "paper": "2027-01-04",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2027",
+      "event_end": "2027-03-15",
+      "event_start": "2027-03-15",
+      "event_type": "Summit",
+      "id": "openshellcon-eu-2027",
+      "indexing": "",
+      "location": "Barcelona, Spain",
+      "mode": "In person",
+      "name": "OpenShellCon Europe 2027 (CNCF-hosted co-located event, KubeCon + CloudNativeCon Europe)",
+      "organization": "CNCF",
+      "organization_group": "Other",
+      "source_basis": "Primary venue page",
+      "source_url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/openshellcon/",
+      "topics": [
+        "agent sandboxing",
+        "AI governance",
+        "agent observability",
+        "OpenTelemetry",
+        "Kubernetes"
       ]
     },
     {
@@ -3305,7 +3348,7 @@
       "event_type": "Academic conference",
       "id": "www-synweb-2027",
       "indexing": "ACM DL (Companion Proceedings)",
-      "location": "Dublin, Ireland",
+      "location": "Dublin, Ireland (TheWebConf 2027)",
       "mode": "In person",
       "name": "SynWeb: 1st Workshop on Trustworthy Synthetic Data for the Web: Generation, Verification, and Governance",
       "organization": "ACM / The Web Conference 2027",
@@ -3405,7 +3448,7 @@
       "confidence": "verified",
       "deadlines": {
         "abstract": "",
-        "camera_ready": "",
+        "camera_ready": "2027-02-28",
         "gates": [
           {
             "date": "2027-01-05",
@@ -3433,6 +3476,45 @@
       "topics": [
         "data systems education",
         "training"
+      ]
+    },
+    {
+      "acronym": "DASFAA PhD Forum",
+      "categories": [
+        "Data & databases"
+      ],
+      "confidence": "verified",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-01-05",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "2027-01-25",
+        "paper": "2027-01-05",
+        "precision": "date",
+        "timezone": "AoE"
+      },
+      "edition": "2027",
+      "event_end": "2027-05-30",
+      "event_start": "2027-05-27",
+      "event_type": "Academic conference",
+      "id": "dasfaa-phd-forum-2027",
+      "indexing": "",
+      "location": "Shenyang, China",
+      "mode": "In person",
+      "name": "DASFAA 2027 PhD Forum",
+      "organization": "DASFAA",
+      "organization_group": "Springer",
+      "source_basis": "Primary venue page",
+      "source_url": "https://dasfaa2027.github.io/CallforPhDForum/list.htm",
+      "topics": [
+        "PhD forum",
+        "database systems",
+        "data management"
       ]
     },
     {
@@ -3543,7 +3625,7 @@
       "event_type": "Industry conference",
       "id": "scenic-city-summit-2027",
       "indexing": "",
-      "location": "Chattanooga, TN, USA",
+      "location": "University of Tennessee at Chattanooga, Chattanooga, TN, USA",
       "mode": "In person",
       "name": "Scenic City Summit 2027",
       "organization": "Scenic City Summit",
@@ -3586,7 +3668,7 @@
       "event_type": "Academic conference",
       "id": "buildsys-2027",
       "indexing": "ACM DL",
-      "location": "Atlanta, GA, USA (ACM Sustainability Week at FCRC 2027)",
+      "location": "FCRC 2027 (city not stated on the call page)",
       "mode": "In person",
       "name": "ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation",
       "organization": "ACM SIGEnergy",
@@ -3703,7 +3785,7 @@
       "event_type": "Academic conference",
       "id": "edbt-dq4ai-2027",
       "indexing": "Scopus, DBLP (CEUR-WS)",
-      "location": "Lille, France (EDBT/ICDT 2027)",
+      "location": "Lille, France",
       "mode": "In person",
       "name": "2nd International Workshop on Data Quality for Artificial Intelligence (DQ4AI 2027)",
       "organization": "EDBT/ICDT 2027 workshop organisers",
@@ -3743,7 +3825,7 @@
       "event_type": "Academic conference",
       "id": "mxp4s-2027",
       "indexing": "IEEE Xplore, Scopus",
-      "location": "Seattle (Bellevue), WA, USA",
+      "location": "Location to be announced (IPDPS 2027 workshop)",
       "mode": "In person",
       "name": "2nd Workshop on Mixed- and Adaptive-Precision Numerics for Scientific Computing (at IPDPS 2027)",
       "organization": "IEEE IPDPS",
@@ -3782,7 +3864,7 @@
       "event_type": "Industry conference",
       "id": "7x24-spring-spring-2027",
       "indexing": "",
-      "location": "Orlando, FL, USA",
+      "location": "JW Marriott Orlando Grande Lakes, Orlando, FL, USA",
       "mode": "In person",
       "name": "7x24 Exchange Spring Conference",
       "organization": "7x24 Exchange International",
@@ -3819,13 +3901,13 @@
         "precision": "date",
         "timezone": "See source"
       },
-      "edition": "18th (2027)",
+      "edition": "2027",
       "event_end": "2027-06-11",
       "event_start": "2027-06-05",
       "event_type": "Academic conference",
       "id": "e-energy-18th-2027",
       "indexing": "ACM DL, DBLP, Scopus",
-      "location": "Atlanta, GA, USA (ACM Sustainability Week)",
+      "location": "Atlanta, USA",
       "mode": "In person",
       "name": "ACM Intl Conference on Future and Sustainable Energy Systems",
       "organization": "ACM",
@@ -3855,7 +3937,7 @@
             "kind": "Paper"
           }
         ],
-        "notification": "2027-06-17",
+        "notification": "2027-04-20",
         "paper": "2027-01-11",
         "precision": "date",
         "timezone": "See source"
@@ -3903,7 +3985,7 @@
       "event_type": "Academic conference",
       "id": "esorics-esorics-2027-32nd",
       "indexing": "Scopus, DBLP",
-      "location": "University of Vienna, Vienna, Austria",
+      "location": "Vienna, Austria",
       "mode": "TBA",
       "name": "European Symposium on Research in Computer Security",
       "organization": "Springer LNCS",
@@ -3978,7 +4060,7 @@
       "event_type": "Industry conference",
       "id": "odsc-east-2027",
       "indexing": "",
-      "location": "Boston, MA, USA",
+      "location": "Boston, USA",
       "mode": "In person",
       "name": "Open Data Science Conference East",
       "organization": "ODSC",
@@ -4085,7 +4167,7 @@
             "kind": "Paper"
           }
         ],
-        "notification": "",
+        "notification": "2027-01-22",
         "paper": "2027-01-10",
         "precision": "date",
         "timezone": "See source"
@@ -4096,7 +4178,7 @@
       "event_type": "Summit",
       "id": "iceberg-summit-2027",
       "indexing": "",
-      "location": "Santa Clara, California, USA",
+      "location": "Santa Clara, California, United States",
       "mode": "TBA",
       "name": "Apache Iceberg Summit",
       "organization": "ASF/Linux Fdn",
@@ -4150,6 +4232,47 @@
       ]
     },
     {
+      "acronym": "dxday AI 2027",
+      "categories": [
+        "AI & machine learning",
+        "Systems & cloud"
+      ],
+      "confidence": "verified",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-01-10",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "",
+        "paper": "2027-01-10",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2027",
+      "event_end": "2027-04-12",
+      "event_start": "2027-04-12",
+      "event_type": "Industry conference",
+      "id": "dxday-ai-2027-2027",
+      "indexing": "",
+      "location": "Bologna, Italy",
+      "mode": "In person",
+      "name": "dxday 2027 - AI Edition",
+      "organization": "GrUSP",
+      "organization_group": "Other",
+      "source_basis": "Primary venue page",
+      "source_url": "https://sessionize.com/dxday-2027-AI-edition/",
+      "topics": [
+        "developer experience",
+        "platform engineering",
+        "AI SRE",
+        "AI cost"
+      ]
+    },
+    {
       "acronym": "doors",
       "categories": [
         "Systems & cloud"
@@ -4169,7 +4292,7 @@
         "precision": "date",
         "timezone": "AoE"
       },
-      "edition": "7th (2027)",
+      "edition": "2027",
       "event_end": "2027-04-02",
       "event_start": "2027-04-02",
       "event_type": "Academic conference",
@@ -4186,6 +4309,45 @@
         "edge computing",
         "distributed systems",
         "IoT"
+      ]
+    },
+    {
+      "acronym": "Hamburg Python Pizza",
+      "categories": [
+        "Data & databases",
+        "Open source & community"
+      ],
+      "confidence": "verified",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-01-10",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "",
+        "paper": "2027-01-10",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2027",
+      "event_end": "2027-02-27",
+      "event_start": "2027-02-27",
+      "event_type": "Open-source meetup",
+      "id": "hamburg-python-pizza-2027",
+      "indexing": "",
+      "location": "Hamburg, Germany (and online)",
+      "mode": "Hybrid",
+      "name": "Hamburg Python Pizza 2027",
+      "organization": "Hamburg Python Pizza",
+      "organization_group": "Other",
+      "source_basis": "Primary venue page",
+      "source_url": "https://hamburg.python.pizza/",
+      "topics": [
+        "Python",
+        "lightning talks"
       ]
     },
     {
@@ -4234,6 +4396,45 @@
       ]
     },
     {
+      "acronym": "Infinite AI Conf",
+      "categories": [
+        "AI & machine learning"
+      ],
+      "confidence": "verified",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-01-10",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "",
+        "paper": "2027-01-10",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2027",
+      "event_end": "2027-06-30",
+      "event_start": "2027-06-28",
+      "event_type": "Industry conference",
+      "id": "infinite-ai-conf-2027",
+      "indexing": "",
+      "location": "Mannheim, Germany",
+      "mode": "In person",
+      "name": "Infinite AI Conference 2027",
+      "organization": "developer-world.de",
+      "organization_group": "Other",
+      "source_basis": "Primary venue page",
+      "source_url": "https://sessionize.com/iaic-2027/",
+      "topics": [
+        "AI-assisted development",
+        "agent security",
+        "AI governance"
+      ]
+    },
+    {
       "acronym": "ICBDT",
       "categories": [
         "Data & databases"
@@ -4241,7 +4442,7 @@
       "confidence": "verified",
       "deadlines": {
         "abstract": "",
-        "camera_ready": "",
+        "camera_ready": "2027-03-05",
         "gates": [
           {
             "date": "2027-01-10",
@@ -4279,7 +4480,7 @@
       "confidence": "verified",
       "deadlines": {
         "abstract": "2027-01-10",
-        "camera_ready": "2027-04-04",
+        "camera_ready": "2027-04-11",
         "gates": [
           {
             "date": "2027-01-10",
@@ -4411,7 +4612,7 @@
             "kind": "Paper"
           }
         ],
-        "notification": "2027-02-02",
+        "notification": "",
         "paper": "2027-01-10",
         "precision": "date",
         "timezone": "See source"
@@ -4422,7 +4623,7 @@
       "event_type": "Industry conference",
       "id": "pytorch-conf-eu-2027",
       "indexing": "",
-      "location": "Amsterdam, Netherlands",
+      "location": "Beurs van Berlage, Amsterdam, The Netherlands",
       "mode": "In person",
       "name": "PyTorch Conference Europe 2027",
       "organization": "PyTorch Foundation",
@@ -4462,7 +4663,7 @@
       "event_type": "Industry conference",
       "id": "salon-data-lyon-2027-1st-lyon-edition",
       "indexing": "",
-      "location": "Centre des Congres, Cite Internationale, Lyon, France",
+      "location": "Centre des Congrès, Cité Internationale, Lyon, France",
       "mode": "In person",
       "name": "Salon Data & IA - Lyon 2027",
       "organization": "Salon de la Data (volunteers)",
@@ -4662,7 +4863,7 @@
       "event_type": "Industry conference",
       "id": "grafanacon-2027",
       "indexing": "",
-      "location": "New York, NY, USA",
+      "location": "New York, USA",
       "mode": "TBA",
       "name": "GrafanaCON 2027",
       "organization": "Grafana Labs",
@@ -4702,7 +4903,7 @@
       "event_type": "Academic conference",
       "id": "www-greenweb-2027",
       "indexing": "ACM DL (Companion Proceedings), Scopus, DBLP",
-      "location": "Dublin, Ireland (The Web Conference 2027)",
+      "location": "Dublin, Ireland",
       "mode": "In person",
       "name": "GreenWeb 2027: First International Workshop on Sustainable and Energy-Efficient Web and AI",
       "organization": "ACM / The Web Conference 2027",
@@ -4936,7 +5137,7 @@
       "event_type": "Open-source meetup",
       "id": "pgconf-dev-2027",
       "indexing": "",
-      "location": "Plaza Centre-Ville, Montreal, Canada",
+      "location": "Plaza Centre-Ville, Montréal, QC, Canada",
       "mode": "TBA",
       "name": "PGConf.dev (PostgreSQL Development Conference)",
       "organization": "PG Community",
@@ -4973,7 +5174,7 @@
       "event_type": "Industry conference",
       "id": "data-platform-next-step-2027",
       "indexing": "",
-      "location": "Aarhus, Denmark",
+      "location": "Radisson Blu Scandinavia Hotel, Aarhus, Denmark",
       "mode": "In person",
       "name": "Data Platform Next Step",
       "organization": "Data Platform Next Step (Microsoft data community, Denmark)",
@@ -4993,7 +5194,7 @@
       "confidence": "verified",
       "deadlines": {
         "abstract": "",
-        "camera_ready": "2027-03-18",
+        "camera_ready": "",
         "gates": [
           {
             "date": "2027-01-13",
@@ -5052,7 +5253,7 @@
       "event_type": "Academic conference",
       "id": "ict4s-2027",
       "indexing": "",
-      "location": "Sorbonne University, Paris, France",
+      "location": "Paris, France",
       "mode": "In person",
       "name": "International Conference on ICT for Sustainability",
       "organization": "ICT4S steering committee",
@@ -5094,7 +5295,7 @@
       "event_type": "Open-source meetup",
       "id": "pycon-lt-2027",
       "indexing": "",
-      "location": "Vilnius, Lithuania",
+      "location": "Hotel Panorama Vilnius, Vilnius, Lithuania",
       "mode": "In person",
       "name": "PyCon Lithuania 2027",
       "organization": "PyCon Lithuania",
@@ -5131,11 +5332,11 @@
       },
       "edition": "2027",
       "event_end": "2027-07-24",
-      "event_start": "2027-07-18",
+      "event_start": "2027-07-19",
       "event_type": "Academic conference",
       "id": "sigir-2027",
       "indexing": "Scopus, DBLP, Scholar",
-      "location": "San Jose, CA, USA",
+      "location": "San Jose, California, USA",
       "mode": "TBA",
       "name": "ACM SIGIR Conference on Research and Development in Information Retrieval",
       "organization": "ACM",
@@ -5174,7 +5375,7 @@
       "event_type": "Summit",
       "id": "open-source-ai-workshops-2027",
       "indexing": "",
-      "location": "Fribourg and Zurich, Switzerland",
+      "location": "HES-SO Fribourg (6 Apr) and IBM Switzerland, Zurich (7 Apr), Switzerland",
       "mode": "In person",
       "name": "Open Source AI Workshops 2027",
       "organization": "CH Open",
@@ -5344,6 +5545,51 @@
       "topics": [
         "AIOps",
         "edge-cloud operations"
+      ]
+    },
+    {
+      "acronym": "LATHC",
+      "categories": [
+        "Architecture & hardware",
+        "Systems & cloud"
+      ],
+      "confidence": "verified",
+      "deadlines": {
+        "abstract": "2027-01-15",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-01-15",
+            "kind": "Abstract"
+          },
+          {
+            "date": "2027-01-15",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "2027-01-22",
+        "paper": "2027-01-15",
+        "precision": "date",
+        "timezone": "AoE"
+      },
+      "edition": "2027",
+      "event_end": "2027-03-21",
+      "event_start": "2027-03-21",
+      "event_type": "Academic conference",
+      "id": "lathc-2027",
+      "indexing": "",
+      "location": "Salt Lake City, Utah, USA (co-located with CGO 2027)",
+      "mode": "In person",
+      "name": "5th Languages, Architectures, and Tools for Heterogeneous Computing Workshop (LATHC 2027)",
+      "organization": "CGO 2027 workshop",
+      "organization_group": "Other",
+      "source_basis": "Primary venue page",
+      "source_url": "https://jnamaral.github.io/LATHC27/",
+      "topics": [
+        "heterogeneous computing",
+        "programming languages",
+        "accelerators",
+        "compilers"
       ]
     },
     {
@@ -6033,6 +6279,52 @@
       ]
     },
     {
+      "acronym": "TileSys",
+      "categories": [
+        "AI & machine learning",
+        "Architecture & hardware"
+      ],
+      "confidence": "verified",
+      "deadlines": {
+        "abstract": "2027-01-15",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-01-15",
+            "kind": "Abstract"
+          },
+          {
+            "date": "2027-01-15",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "2027-02-05",
+        "paper": "2027-01-15",
+        "precision": "date",
+        "timezone": "AoE"
+      },
+      "edition": "2027",
+      "event_end": "2027-03-24",
+      "event_start": "2027-03-20",
+      "event_type": "Academic conference",
+      "id": "tilesys-2027",
+      "indexing": "",
+      "location": "Salt Lake City, Utah, USA (co-located with CGO 2027)",
+      "mode": "In person",
+      "name": "Workshop on Tile-Based Programming Models, Compilers, and Systems (TileSys 2027)",
+      "organization": "CGO 2027 workshop (George Mason University organisers)",
+      "organization_group": "Other",
+      "source_basis": "Primary venue page",
+      "source_url": "https://tilesys.github.io/2027/call.html",
+      "topics": [
+        "tile-based programming",
+        "GPU kernels",
+        "compilers",
+        "accelerators",
+        "AI-assisted kernel generation"
+      ]
+    },
+    {
       "acronym": "WEPPE",
       "categories": [
         "Systems & cloud"
@@ -6307,6 +6599,46 @@
       "source_url": "https://icml.cc/",
       "topics": [
         "Machine Learning"
+      ]
+    },
+    {
+      "acronym": "PyCon US Maintainer Summit",
+      "categories": [
+        "Data & databases",
+        "Open source & community"
+      ],
+      "confidence": "verified",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-01-16",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "",
+        "paper": "2027-01-16",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2027",
+      "event_end": "2027-05-15",
+      "event_start": "2027-05-15",
+      "event_type": "Summit",
+      "id": "pycon-us-maintainer-summit-2027",
+      "indexing": "",
+      "location": "Long Beach, CA, USA",
+      "mode": "In person",
+      "name": "Maintainer Summit at PyCon US 2027",
+      "organization": "PyCon US Maintainer Summit organisers",
+      "organization_group": "Other",
+      "source_basis": "Primary venue page",
+      "source_url": "https://maintainer-summit.us.pycon.org/speakers/propose/",
+      "topics": [
+        "Python",
+        "open source maintenance",
+        "sustainability"
       ]
     },
     {
@@ -6913,6 +7245,47 @@
       ]
     },
     {
+      "acronym": "Ceph Days India",
+      "categories": [
+        "Architecture & hardware",
+        "Open source & community",
+        "Systems & cloud"
+      ],
+      "confidence": "verified",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-01-18",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "",
+        "paper": "2027-01-18",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2027",
+      "event_end": "2027-02-25",
+      "event_start": "2027-02-25",
+      "event_type": "Open-source meetup",
+      "id": "ceph-days-india-2027",
+      "indexing": "",
+      "location": "Bangalore, India",
+      "mode": "In person",
+      "name": "Ceph Days India 2027",
+      "organization": "Ceph community",
+      "organization_group": "Other",
+      "source_basis": "Primary venue page",
+      "source_url": "https://ceph.io/en/community/events/2027/ceph-days-india/",
+      "topics": [
+        "Ceph",
+        "object storage",
+        "software-defined storage"
+      ]
+    },
+    {
       "acronym": "CPAL",
       "categories": [
         "AI & machine learning"
@@ -7089,7 +7462,7 @@
       "discovery": {
         "discovered_at": "2026-10-16T12:25:34Z",
         "external_id": "7c8faa8b12983ba4",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -8365,6 +8738,46 @@
       "topics": [
         "Data engineering",
         "AI engineering"
+      ]
+    },
+    {
+      "acronym": "IFIP Networking",
+      "categories": [
+        "Systems & cloud"
+      ],
+      "confidence": "verified",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "2027-05-07",
+        "gates": [
+          {
+            "date": "2027-01-22",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "2027-04-09",
+        "paper": "2027-01-22",
+        "precision": "date",
+        "timezone": "AoE"
+      },
+      "edition": "2027",
+      "event_end": "2027-06-16",
+      "event_start": "2027-06-13",
+      "event_type": "Academic conference",
+      "id": "ifip-networking-2027",
+      "indexing": "IEEE Xplore, DBLP",
+      "location": "University College Dublin, Dublin, Ireland",
+      "mode": "In person",
+      "name": "IFIP Networking 2027 Conference",
+      "organization": "IFIP TC6",
+      "organization_group": "IEEE",
+      "source_basis": "Primary venue page",
+      "source_url": "https://networking.ifip.org/2027/index.php/author-info/call-for-papers",
+      "topics": [
+        "data center networking",
+        "edge/cloud continuum",
+        "in-network computing",
+        "network measurement"
       ]
     },
     {
@@ -9802,7 +10215,7 @@
       "discovery": {
         "discovered_at": "2026-10-30T14:08:59Z",
         "external_id": "1ddcbbcc385312b1",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -11605,6 +12018,48 @@
       ]
     },
     {
+      "acronym": "AWS CD Egypt",
+      "categories": [
+        "AI & machine learning",
+        "Systems & cloud"
+      ],
+      "confidence": "verified",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-02-01",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "",
+        "paper": "2027-02-01",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2027",
+      "event_end": "2027-04-17",
+      "event_start": "2027-04-17",
+      "event_type": "Open-source meetup",
+      "id": "aws-cd-egypt-2027",
+      "indexing": "",
+      "location": "Giza, Egypt",
+      "mode": "In person",
+      "name": "AWS Community Day Egypt 2027",
+      "organization": "AWS Community Egypt",
+      "organization_group": "Other",
+      "source_basis": "Primary venue page",
+      "source_url": "https://sessionize.com/aws-community-day-egypt-2027/",
+      "topics": [
+        "AWS",
+        "cloud",
+        "generative AI",
+        "serverless",
+        "DevOps"
+      ]
+    },
+    {
       "acronym": "Global Azure Bulgaria",
       "categories": [
         "Data & databases",
@@ -11642,6 +12097,47 @@
         "Azure",
         "Cloud",
         "Data platform"
+      ]
+    },
+    {
+      "acronym": "Global Azure Milano",
+      "categories": [
+        "AI & machine learning",
+        "Systems & cloud"
+      ],
+      "confidence": "verified",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-02-01",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "",
+        "paper": "2027-02-01",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2027",
+      "event_end": "2027-04-08",
+      "event_start": "2027-04-08",
+      "event_type": "Open-source meetup",
+      "id": "global-azure-milano-2027",
+      "indexing": "",
+      "location": "Milan, Italy",
+      "mode": "In person",
+      "name": "Global Azure Milano 2027",
+      "organization": "Azure Meetup Milano / Cloud Champions",
+      "organization_group": "Other",
+      "source_basis": "Primary venue page",
+      "source_url": "https://sessionize.com/global-azure-milano-2027/",
+      "topics": [
+        "Azure",
+        "cloud",
+        "machine learning",
+        "DevOps"
       ]
     },
     {
@@ -12505,6 +13001,48 @@
         "LLM agents",
         "structured data",
         "text-to-SQL"
+      ]
+    },
+    {
+      "acronym": "AgenticCon Berlin",
+      "categories": [
+        "AI & machine learning",
+        "Systems & cloud"
+      ],
+      "confidence": "verified",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-02-07",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "",
+        "paper": "2027-02-07",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2027",
+      "event_end": "2027-06-02",
+      "event_start": "2027-06-02",
+      "event_type": "Industry conference",
+      "id": "agenticcon-berlin-2027",
+      "indexing": "",
+      "location": "Berlin, Germany",
+      "mode": "In person",
+      "name": "AgenticCon Berlin 2027",
+      "organization": "AgenticCon",
+      "organization_group": "Other",
+      "source_basis": "Primary venue page",
+      "source_url": "https://sessionize.com/agenticcon-berlin-2027/",
+      "topics": [
+        "AI platform",
+        "agent infrastructure",
+        "model serving",
+        "self-hosted models",
+        "token cost"
       ]
     },
     {
@@ -13437,12 +13975,12 @@
         "timezone": "See source"
       },
       "edition": "2027",
-      "event_end": "2027-07-19",
-      "event_start": "2027-07-13",
+      "event_end": "2027-07-25",
+      "event_start": "2027-07-19",
       "event_type": "Open-source meetup",
       "id": "europython-2027",
       "indexing": "",
-      "location": "TBA",
+      "location": "ICE Kraków, Poland",
       "mode": "In person",
       "name": "EuroPython",
       "organization": "EuroPython Society",
@@ -14603,6 +15141,45 @@
       ]
     },
     {
+      "acronym": "ICDE PhD",
+      "categories": [
+        "Data & databases"
+      ],
+      "confidence": "verified",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "2027-03-10",
+        "gates": [
+          {
+            "date": "2027-02-24",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "2027-03-01",
+        "paper": "2027-02-24",
+        "precision": "date",
+        "timezone": "AoE"
+      },
+      "edition": "2027",
+      "event_end": "2027-05-21",
+      "event_start": "2027-05-17",
+      "event_type": "Academic conference",
+      "id": "icde-phd-2027",
+      "indexing": "IEEE Xplore",
+      "location": "Copenhagen, Denmark",
+      "mode": "In person",
+      "name": "ICDE 2027 Ph.D. Symposium",
+      "organization": "IEEE ICDE",
+      "organization_group": "IEEE",
+      "source_basis": "Primary venue page",
+      "source_url": "https://icde2027.github.io/cf-phd-symposium.html",
+      "topics": [
+        "PhD symposium",
+        "data engineering",
+        "database systems"
+      ]
+    },
+    {
       "acronym": "CAIS",
       "categories": [
         "Systems & cloud",
@@ -15390,6 +15967,48 @@
       "topics": [
         "Security",
         "privacy"
+      ]
+    },
+    {
+      "acronym": "DevBcn 2027",
+      "categories": [
+        "AI & machine learning",
+        "Systems & cloud"
+      ],
+      "confidence": "verified",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-03-01",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "",
+        "paper": "2027-03-01",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2027",
+      "event_end": "2027-07-07",
+      "event_start": "2027-07-06",
+      "event_type": "Industry conference",
+      "id": "devbcn-2027-2027",
+      "indexing": "",
+      "location": "Barcelona, Spain",
+      "mode": "In person",
+      "name": "DevBcn 2027 - Barcelona Developers Conference",
+      "organization": "DevBcn",
+      "organization_group": "Other",
+      "source_basis": "Primary venue page",
+      "source_url": "https://sessionize.com/devbcn-2027/",
+      "topics": [
+        "Java",
+        "AI engineering",
+        "cloud",
+        "Kubernetes",
+        "DevOps"
       ]
     },
     {
@@ -16191,6 +16810,50 @@
       ]
     },
     {
+      "acronym": "SIGMOD JRS",
+      "categories": [
+        "Data & databases"
+      ],
+      "confidence": "verified",
+      "deadlines": {
+        "abstract": "2027-03-08",
+        "camera_ready": "2027-04-26",
+        "gates": [
+          {
+            "date": "2027-03-08",
+            "kind": "Abstract"
+          },
+          {
+            "date": "2027-03-08",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "2027-04-05",
+        "paper": "2027-03-08",
+        "precision": "date",
+        "timezone": "AoE"
+      },
+      "edition": "2027",
+      "event_end": "2027-06-18",
+      "event_start": "2027-06-13",
+      "event_type": "Academic conference",
+      "id": "sigmod-jrs-2027",
+      "indexing": "",
+      "location": "Huntington Beach, California, USA",
+      "mode": "In person",
+      "name": "SIGMOD 2027 Junior Researcher Symposium",
+      "organization": "ACM SIGMOD",
+      "organization_group": "ACM",
+      "source_basis": "Primary venue page",
+      "source_url": "https://2027.sigmod.org/sigmod_jrs.shtml",
+      "topics": [
+        "data management systems",
+        "data science",
+        "ML for data",
+        "PhD symposium"
+      ]
+    },
+    {
       "acronym": "ISMAR",
       "categories": [
         "Graphics, vision & XR"
@@ -16552,83 +17215,6 @@
       ]
     },
     {
-      "acronym": "Budapest Data+AI",
-      "categories": [
-        "AI & machine learning",
-        "Data & databases"
-      ],
-      "confidence": "projected",
-      "deadlines": {
-        "abstract": "",
-        "camera_ready": "",
-        "gates": [
-          {
-            "date": "2027-03-15",
-            "kind": "Paper"
-          }
-        ],
-        "notification": "",
-        "paper": "2027-03-15",
-        "precision": "date",
-        "timezone": "See source"
-      },
-      "edition": "2027",
-      "event_end": "",
-      "event_start": "",
-      "event_type": "Industry conference",
-      "id": "budapest-data-ai-2027",
-      "indexing": "",
-      "location": "Budapest, Hungary",
-      "mode": "Hybrid",
-      "name": "Budapest Data+AI Forum",
-      "organization": "Budapest Data Forum",
-      "organization_group": "Other",
-      "source_basis": "Historical cadence projection",
-      "source_url": "https://sessionize.com/budapestdai26/",
-      "topics": [
-        "data platforms",
-        "streaming"
-      ]
-    },
-    {
-      "acronym": "ADBIS",
-      "categories": [
-        "Data & databases",
-        "Systems & cloud"
-      ],
-      "confidence": "projected",
-      "deadlines": {
-        "abstract": "",
-        "camera_ready": "",
-        "gates": [
-          {
-            "date": "2027-03-15",
-            "kind": "Paper"
-          }
-        ],
-        "notification": "",
-        "paper": "2027-03-15",
-        "precision": "date",
-        "timezone": "See source"
-      },
-      "edition": "2027",
-      "event_end": "",
-      "event_start": "",
-      "event_type": "Academic conference",
-      "id": "adbis-2027",
-      "indexing": "Scopus, DBLP, Scholar",
-      "location": "TBA",
-      "mode": "TBA",
-      "name": "European Conference on Advances in Databases and Information Systems",
-      "organization": "Springer",
-      "organization_group": "Springer",
-      "source_basis": "Historical cadence projection",
-      "source_url": "https://www.adbis.eu/",
-      "topics": [
-        "Databases"
-      ]
-    },
-    {
       "acronym": "DEXA",
       "categories": [
         "Data & databases",
@@ -16829,17 +17415,17 @@
       "categories": [
         "Systems & cloud"
       ],
-      "confidence": "projected",
+      "confidence": "verified",
       "deadlines": {
         "abstract": "",
-        "camera_ready": "",
+        "camera_ready": "2027-07-27",
         "gates": [
           {
             "date": "2027-03-16",
             "kind": "Paper"
           }
         ],
-        "notification": "",
+        "notification": "2027-06-03",
         "paper": "2027-03-16",
         "precision": "date",
         "timezone": "AoE"
@@ -16850,12 +17436,12 @@
       "event_type": "Academic conference",
       "id": "fast-2028",
       "indexing": "Scopus, DBLP, Scholar",
-      "location": "Seattle, WA, USA",
+      "location": "Grand Hyatt Seattle, Seattle, WA, USA",
       "mode": "In person",
       "name": "USENIX Conference on File and Storage Technologies",
       "organization": "USENIX",
       "organization_group": "USENIX",
-      "source_basis": "Historical cadence projection",
+      "source_basis": "Primary venue page",
       "source_url": "https://www.usenix.org/conferences",
       "topics": [
         "Storage"
@@ -17175,6 +17761,44 @@
       "source_url": "https://ieeevis.org/",
       "topics": [
         "Visualization"
+      ]
+    },
+    {
+      "acronym": "Conf42 Tokenomics",
+      "categories": [
+        "AI & machine learning"
+      ],
+      "confidence": "verified",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-03-22",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "",
+        "paper": "2027-03-22",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2027",
+      "event_end": "2027-04-22",
+      "event_start": "2027-04-22",
+      "event_type": "Industry conference",
+      "id": "conf42-tokenomics-2027",
+      "indexing": "",
+      "location": "Online",
+      "mode": "Online",
+      "name": "Conf42 Tokenomics 2027",
+      "organization": "Conf42",
+      "organization_group": "Other",
+      "source_basis": "Primary venue page",
+      "source_url": "https://cfp.ninja/e/conf42-tokenomics-2027",
+      "topics": [
+        "LLM token cost",
+        "AI economics"
       ]
     },
     {
@@ -17954,6 +18578,46 @@
       ]
     },
     {
+      "acronym": "Escape 2027",
+      "categories": [
+        "AI & machine learning",
+        "Systems & cloud"
+      ],
+      "confidence": "verified",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-03-31",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "",
+        "paper": "2027-03-31",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2027",
+      "event_end": "2027-09-09",
+      "event_start": "2027-09-09",
+      "event_type": "Industry conference",
+      "id": "escape-2027-2027",
+      "indexing": "",
+      "location": "Johannesburg, South Africa (hybrid across four countries)",
+      "mode": "Hybrid",
+      "name": "Escape 2027",
+      "organization": "BBD Software",
+      "organization_group": "Other",
+      "source_basis": "Primary venue page",
+      "source_url": "https://sessionize.com/escape-2027/",
+      "topics": [
+        "AI",
+        "software architecture",
+        "emerging technology"
+      ]
+    },
+    {
       "acronym": "Genesys AI Chicago",
       "categories": [
         "AI & machine learning"
@@ -18068,6 +18732,44 @@
       ]
     },
     {
+      "acronym": "T-DOSE 2027",
+      "categories": [
+        "Open source & community"
+      ],
+      "confidence": "verified",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-03-31",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "",
+        "paper": "2027-03-31",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2027",
+      "event_end": "2027-06-06",
+      "event_start": "2027-06-05",
+      "event_type": "Open-source meetup",
+      "id": "t-dose-2027-2027",
+      "indexing": "",
+      "location": "Geldrop (near Eindhoven), Netherlands",
+      "mode": "In person",
+      "name": "T-DOSE 2027 - Technical Dutch Open Source Event",
+      "organization": "T-DOSE",
+      "organization_group": "Other",
+      "source_basis": "Primary venue page",
+      "source_url": "https://pretalx.t-dose.org/2027/cfp",
+      "topics": [
+        "open source",
+        "free software"
+      ]
+    },
+    {
       "acronym": "SC",
       "categories": [
         "Systems & cloud",
@@ -18140,6 +18842,48 @@
       "source_url": "https://www.dexa.org/",
       "topics": [
         "Data Warehousing"
+      ]
+    },
+    {
+      "acronym": "ADBIS",
+      "categories": [
+        "Data & databases",
+        "Systems & cloud"
+      ],
+      "confidence": "verified",
+      "deadlines": {
+        "abstract": "2027-04-02",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-04-02",
+            "kind": "Abstract"
+          },
+          {
+            "date": "2027-04-09",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "2027-05-30",
+        "paper": "2027-04-09",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2027",
+      "event_end": "2027-09-29",
+      "event_start": "2027-09-27",
+      "event_type": "Academic conference",
+      "id": "adbis-2027",
+      "indexing": "Scopus, DBLP, Scholar",
+      "location": "San Servolo Island, Venice, Italy",
+      "mode": "TBA",
+      "name": "European Conference on Advances in Databases and Information Systems",
+      "organization": "Springer",
+      "organization_group": "Springer",
+      "source_basis": "Primary venue page",
+      "source_url": "https://www.adbis.eu/",
+      "topics": [
+        "Databases"
       ]
     },
     {
@@ -34907,6 +35651,113 @@
       ]
     },
     {
+      "acronym": "ISC",
+      "categories": [
+        "Systems & cloud"
+      ],
+      "confidence": "projected",
+      "deadlines": {
+        "abstract": "2027-12-21",
+        "camera_ready": "2028-04-08",
+        "gates": [
+          {
+            "date": "2027-12-21",
+            "kind": "Abstract"
+          },
+          {
+            "date": "2027-12-21",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "2028-03-15",
+        "paper": "2027-12-21",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2028",
+      "event_end": "2028-06-10",
+      "event_start": "2028-06-08",
+      "event_type": "Academic conference",
+      "id": "isc-2028",
+      "indexing": "IEEE Xplore, Scholar",
+      "location": "TBA",
+      "mode": "TBA",
+      "name": "ISC High Performance (research papers)",
+      "organization": "ISC Group / IEEE",
+      "organization_group": "IEEE",
+      "previous_cycle": {
+        "abstract": "2026-12-21",
+        "camera_ready": "2027-04-08",
+        "closed": "2026-12-21",
+        "confidence": "verified",
+        "edition": "2027",
+        "event_end": "2027-06-10",
+        "event_start": "2027-06-08",
+        "location": "Hamburg, Germany",
+        "notification": "2027-03-15",
+        "paper": "2026-12-21",
+        "source_url": "https://isc-hpc.com/submissions/research-paper/"
+      },
+      "source_basis": "Historical cadence projection",
+      "source_url": "https://isc-hpc.com/submissions/research-paper/",
+      "topics": [
+        "HPC"
+      ]
+    },
+    {
+      "acronym": "Current Bengaluru",
+      "categories": [
+        "Data & databases",
+        "Open source & community"
+      ],
+      "confidence": "projected",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-12-22",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "",
+        "paper": "2027-12-22",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2028",
+      "event_end": "2028-04-22",
+      "event_start": "2028-04-22",
+      "event_type": "Industry conference",
+      "id": "current-bengaluru-2028",
+      "indexing": "",
+      "location": "TBA",
+      "mode": "TBA",
+      "name": "Current Bengaluru (Confluent)",
+      "organization": "Confluent",
+      "organization_group": "Other",
+      "previous_cycle": {
+        "abstract": "",
+        "camera_ready": "",
+        "closed": "2026-12-22",
+        "confidence": "projected",
+        "edition": "2027",
+        "event_end": "2027-04-22",
+        "event_start": "2027-04-22",
+        "location": "Bengaluru, India",
+        "notification": "",
+        "paper": "2026-12-22",
+        "source_url": "https://current.confluent.io/bengaluru"
+      },
+      "source_basis": "Historical cadence projection",
+      "source_url": "https://current.confluent.io/bengaluru",
+      "topics": [
+        "kafka",
+        "flink",
+        "streaming"
+      ]
+    },
+    {
       "acronym": "Current Bengaluru",
       "categories": [
         "Data & databases",
@@ -35007,6 +35858,107 @@
       "source_url": "https://current.confluent.io/london",
       "topics": [
         "Data streaming (Kafka, Flink, Iceberg)"
+      ]
+    },
+    {
+      "acronym": "Current London",
+      "categories": [
+        "Data & databases"
+      ],
+      "confidence": "projected",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-12-22",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "",
+        "paper": "2027-12-22",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2028",
+      "event_end": "",
+      "event_start": "",
+      "event_type": "Industry conference",
+      "id": "current-london-2028",
+      "indexing": "",
+      "location": "TBA",
+      "mode": "TBA",
+      "name": "Current London 2027",
+      "organization": "Confluent",
+      "organization_group": "Other",
+      "previous_cycle": {
+        "abstract": "",
+        "camera_ready": "",
+        "closed": "2026-12-22",
+        "confidence": "projected",
+        "edition": "2027",
+        "event_end": "",
+        "event_start": "",
+        "location": "London, UK",
+        "notification": "",
+        "paper": "2026-12-22",
+        "source_url": "https://current.confluent.io/london"
+      },
+      "source_basis": "Historical cadence projection",
+      "source_url": "https://current.confluent.io/london",
+      "topics": [
+        "Data streaming (Kafka, Flink, Iceberg)"
+      ]
+    },
+    {
+      "acronym": "DevOpsDays Raleigh",
+      "categories": [
+        "Software engineering"
+      ],
+      "confidence": "projected",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-12-22",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "2028-01-15",
+        "paper": "2027-12-22",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2028",
+      "event_end": "2028-04-28",
+      "event_start": "2028-04-27",
+      "event_type": "Industry conference",
+      "id": "devopsdays-raleigh-2028",
+      "indexing": "",
+      "location": "TBA",
+      "mode": "TBA",
+      "name": "DevOpsDays Raleigh 2027",
+      "organization": "devopsdays.org",
+      "organization_group": "Other",
+      "previous_cycle": {
+        "abstract": "",
+        "camera_ready": "",
+        "closed": "2026-12-22",
+        "confidence": "verified",
+        "edition": "2027",
+        "event_end": "2027-04-28",
+        "event_start": "2027-04-27",
+        "location": "McKimmon Conference & Training Center, Raleigh, NC, USA",
+        "notification": "2027-01-15",
+        "paper": "2026-12-22",
+        "source_url": "https://devopsdays.org/events/2027-raleigh/propose/"
+      },
+      "source_basis": "Historical cadence projection",
+      "source_url": "https://devopsdays.org/events/2027-raleigh/propose/",
+      "topics": [
+        "DevOps",
+        "SRE"
       ]
     },
     {
@@ -35116,6 +36068,61 @@
       ]
     },
     {
+      "acronym": "PyData Venice",
+      "categories": [
+        "AI & machine learning",
+        "Data & databases",
+        "Open source & community"
+      ],
+      "confidence": "projected",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-12-22",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "",
+        "paper": "2027-12-22",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2028",
+      "event_end": "2028-02-27",
+      "event_start": "2028-02-27",
+      "event_type": "Industry conference",
+      "id": "pydata-venice-2028",
+      "indexing": "",
+      "location": "TBA",
+      "mode": "TBA",
+      "name": "PyData Venice Day 2027",
+      "organization": "PyData Venice (NumFOCUS)",
+      "organization_group": "Other",
+      "previous_cycle": {
+        "abstract": "",
+        "camera_ready": "",
+        "closed": "2026-12-22",
+        "confidence": "verified",
+        "edition": "2027",
+        "event_end": "2027-02-27",
+        "event_start": "2027-02-27",
+        "location": "Venice, Italy",
+        "notification": "",
+        "paper": "2026-12-22",
+        "source_url": "https://sessionize.com/pydata-venice-day/"
+      },
+      "source_basis": "Historical cadence projection",
+      "source_url": "https://sessionize.com/pydata-venice-day/",
+      "topics": [
+        "PyData",
+        "data engineering",
+        "MLOps",
+        "data science"
+      ]
+    },
+    {
       "acronym": "NAACL",
       "categories": [
         "AI & machine learning"
@@ -35164,6 +36171,109 @@
       "topics": [
         "NLP",
         "LLM"
+      ]
+    },
+    {
+      "acronym": "NAACL",
+      "categories": [
+        "AI & machine learning"
+      ],
+      "confidence": "projected",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "2028-03-03",
+        "gates": [
+          {
+            "date": "2027-12-23",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "2028-02-10",
+        "paper": "2027-12-23",
+        "precision": "date",
+        "timezone": "UTC-12"
+      },
+      "edition": "2028",
+      "event_end": "2028-06-05",
+      "event_start": "2028-06-01",
+      "event_type": "Academic conference",
+      "id": "naacl-2028",
+      "indexing": "Scopus, DBLP, Scholar",
+      "location": "TBA",
+      "mode": "TBA",
+      "name": "Annual Conference of the North American Chapter of the ACL",
+      "organization": "ACL",
+      "organization_group": "Other",
+      "previous_cycle": {
+        "abstract": "",
+        "camera_ready": "2027-03-03",
+        "closed": "2026-12-23",
+        "confidence": "verified",
+        "edition": "2027",
+        "event_end": "2027-06-05",
+        "event_start": "2027-06-01",
+        "location": "San Francisco, California, USA",
+        "notification": "2027-02-10",
+        "paper": "2026-12-23",
+        "source_url": "https://2027.naacl.org/calls/main_conference_papers/"
+      },
+      "source_basis": "Historical cadence projection",
+      "source_url": "https://2027.naacl.org/calls/main_conference_papers/",
+      "topics": [
+        "NLP",
+        "LLM"
+      ]
+    },
+    {
+      "acronym": "Conf42 DevOps",
+      "categories": [
+        "Systems & cloud"
+      ],
+      "confidence": "projected",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-12-24",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "",
+        "paper": "2027-12-24",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2028",
+      "event_end": "2028-01-21",
+      "event_start": "2028-01-21",
+      "event_type": "Industry conference",
+      "id": "conf42-devops-2028",
+      "indexing": "",
+      "location": "TBA",
+      "mode": "TBA",
+      "name": "Conf42 DevOps 2027",
+      "organization": "Conf42",
+      "organization_group": "Other",
+      "previous_cycle": {
+        "abstract": "",
+        "camera_ready": "",
+        "closed": "2026-12-24",
+        "confidence": "verified",
+        "edition": "2027",
+        "event_end": "2027-01-21",
+        "event_start": "2027-01-21",
+        "location": "Online",
+        "notification": "",
+        "paper": "2026-12-24",
+        "source_url": "https://cfp.ninja/e/conf42-devops-2027"
+      },
+      "source_basis": "Historical cadence projection",
+      "source_url": "https://cfp.ninja/e/conf42-devops-2027",
+      "topics": [
+        "DevOps",
+        "CI/CD",
+        "platform engineering"
       ]
     },
     {
@@ -35272,6 +36382,59 @@
       ]
     },
     {
+      "acronym": "AINA",
+      "categories": [
+        "Data & databases",
+        "Systems & cloud"
+      ],
+      "confidence": "projected",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "2028-01-25",
+        "gates": [
+          {
+            "date": "2027-12-25",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "2028-01-10",
+        "paper": "2027-12-25",
+        "precision": "date",
+        "timezone": "AoE"
+      },
+      "edition": "2028",
+      "event_end": "2028-03-26",
+      "event_start": "2028-03-24",
+      "event_type": "Academic conference",
+      "id": "aina-2028",
+      "indexing": "Scopus, DBLP, EI",
+      "location": "TBA",
+      "mode": "TBA",
+      "name": "41st International Conference on Advanced Information Networking and Applications",
+      "organization": "AINA steering committee (Fukuoka Institute of Technology) with Polytechnic University of Tirana",
+      "organization_group": "Springer",
+      "previous_cycle": {
+        "abstract": "",
+        "camera_ready": "2027-01-25",
+        "closed": "2026-12-25",
+        "confidence": "verified",
+        "edition": "2027",
+        "event_end": "2027-03-26",
+        "event_start": "2027-03-24",
+        "location": "Polytechnic University of Tirana, Albania",
+        "notification": "2027-01-10",
+        "paper": "2026-12-25",
+        "source_url": "https://voyager.ce.fit.ac.jp/conf/aina/2027/"
+      },
+      "source_basis": "Historical cadence projection",
+      "source_url": "https://voyager.ce.fit.ac.jp/conf/aina/2027/",
+      "topics": [
+        "distributed computing",
+        "cloud and edge",
+        "information systems"
+      ]
+    },
+    {
       "acronym": "AINA M2EC",
       "categories": [
         "Systems & cloud"
@@ -35321,6 +36484,163 @@
         "multi-cloud",
         "mobile edge computing",
         "edge storage"
+      ]
+    },
+    {
+      "acronym": "AINA M2EC",
+      "categories": [
+        "Systems & cloud"
+      ],
+      "confidence": "projected",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "2028-01-25",
+        "gates": [
+          {
+            "date": "2027-12-25",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "2028-01-10",
+        "paper": "2027-12-25",
+        "precision": "date",
+        "timezone": "AoE"
+      },
+      "edition": "2028",
+      "event_end": "2028-03-26",
+      "event_start": "2028-03-24",
+      "event_type": "Academic conference",
+      "id": "aina-m2ec-2028",
+      "indexing": "Scopus, DBLP, EI",
+      "location": "TBA",
+      "mode": "TBA",
+      "name": "9th International Workshop on Recent Advances for Multi-Clouds and Mobile Edge Computing",
+      "organization": "M2EC organisers (NNTB) at AINA 2027",
+      "organization_group": "Springer",
+      "previous_cycle": {
+        "abstract": "",
+        "camera_ready": "2027-01-25",
+        "closed": "2026-12-25",
+        "confidence": "verified",
+        "edition": "2027",
+        "event_end": "2027-03-26",
+        "event_start": "2027-03-24",
+        "location": "Tirana, Albania (AINA 2027)",
+        "notification": "2027-01-10",
+        "paper": "2026-12-25",
+        "source_url": "https://www.nntb.no/workshops/m2ec-2027/"
+      },
+      "source_basis": "Historical cadence projection",
+      "source_url": "https://www.nntb.no/workshops/m2ec-2027/",
+      "topics": [
+        "multi-cloud",
+        "mobile edge computing",
+        "edge storage"
+      ]
+    },
+    {
+      "acronym": "Budapest Data+AI",
+      "categories": [
+        "AI & machine learning",
+        "Data & databases"
+      ],
+      "confidence": "projected",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-12-28",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "",
+        "paper": "2027-12-28",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2028",
+      "event_end": "2028-05-12",
+      "event_start": "2028-05-10",
+      "event_type": "Industry conference",
+      "id": "budapest-data-ai-2028",
+      "indexing": "",
+      "location": "TBA",
+      "mode": "TBA",
+      "name": "Budapest Data+AI Forum",
+      "organization": "Budapest Data Forum",
+      "organization_group": "Other",
+      "previous_cycle": {
+        "abstract": "",
+        "camera_ready": "",
+        "closed": "2026-12-28",
+        "confidence": "verified",
+        "edition": "2027",
+        "event_end": "2027-05-12",
+        "event_start": "2027-05-10",
+        "location": "Budapest, Hungary",
+        "notification": "",
+        "paper": "2026-12-28",
+        "source_url": "https://sessionize.com/budapestdai27/"
+      },
+      "source_basis": "Historical cadence projection",
+      "source_url": "https://sessionize.com/budapestdai27/",
+      "topics": [
+        "data platforms",
+        "streaming"
+      ]
+    },
+    {
+      "acronym": "Data Analytics Days",
+      "categories": [
+        "Data & databases"
+      ],
+      "confidence": "projected",
+      "deadlines": {
+        "abstract": "",
+        "camera_ready": "",
+        "gates": [
+          {
+            "date": "2027-12-28",
+            "kind": "Paper"
+          }
+        ],
+        "notification": "",
+        "paper": "2027-12-28",
+        "precision": "date",
+        "timezone": "See source"
+      },
+      "edition": "2028",
+      "event_end": "2028-02-06",
+      "event_start": "2028-02-05",
+      "event_type": "Industry conference",
+      "id": "data-analytics-days-2028",
+      "indexing": "",
+      "location": "TBA",
+      "mode": "TBA",
+      "name": "Data Analytics Days 2027",
+      "organization": "Data Analytics Days Málaga",
+      "organization_group": "Other",
+      "previous_cycle": {
+        "abstract": "",
+        "camera_ready": "",
+        "closed": "2026-12-28",
+        "confidence": "verified",
+        "edition": "2027",
+        "event_end": "2027-02-06",
+        "event_start": "2027-02-05",
+        "location": "42 Málaga Fundación Telefónica, Málaga, Spain",
+        "notification": "",
+        "paper": "2026-12-28",
+        "source_url": "https://sessionize.com/DataAnalyticsDays/"
+      },
+      "source_basis": "Historical cadence projection",
+      "source_url": "https://sessionize.com/DataAnalyticsDays/",
+      "topics": [
+        "Microsoft Fabric",
+        "Power BI",
+        "SQL",
+        "analytics"
       ]
     },
     {
@@ -36009,7 +37329,7 @@
       "discovery": {
         "discovered_at": "2026-12-24T14:51:07Z",
         "external_id": "KDD.org/2027/AI4Sciences_Track_Cycle_2",
-        "last_seen_at": "2026-12-28T17:49:43Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "openreview-active-venues",
         "source_name": "OpenReview active venues",
         "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
@@ -36393,7 +37713,7 @@
       "discovery": {
         "discovered_at": "2026-10-29T14:20:04Z",
         "external_id": "a6d5944f8f349c65",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -36636,7 +37956,7 @@
       "discovery": {
         "discovered_at": "2026-10-07T14:30:39Z",
         "external_id": "544f7a784b49a8b5",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -36676,7 +37996,7 @@
       "discovery": {
         "discovered_at": "2026-11-04T15:26:07Z",
         "external_id": "rD1IRd",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -36908,7 +38228,7 @@
       "discovery": {
         "discovered_at": "2026-10-21T22:49:03Z",
         "external_id": "a05544d6ff211151",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -36948,7 +38268,7 @@
       "discovery": {
         "discovered_at": "2026-10-16T12:25:34Z",
         "external_id": "fc40dadc80b80e3f",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -36988,7 +38308,7 @@
       "discovery": {
         "discovered_at": "2026-10-29T14:20:04Z",
         "external_id": "3J5INY",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -37220,7 +38540,7 @@
       "discovery": {
         "discovered_at": "2026-11-11T15:12:30Z",
         "external_id": "r2RIWj",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -37260,7 +38580,7 @@
       "discovery": {
         "discovered_at": "2026-11-12T15:58:41Z",
         "external_id": "01xIOo",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -37421,7 +38741,7 @@
       "discovery": {
         "discovered_at": "2026-10-04T13:11:58Z",
         "external_id": "rjZIxn",
-        "last_seen_at": "2026-12-21T16:52:12Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -37767,7 +39087,7 @@
       "discovery": {
         "discovered_at": "2026-11-14T14:09:12Z",
         "external_id": "pmyIlv",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -38079,7 +39399,7 @@
       "discovery": {
         "discovered_at": "2026-12-24T14:51:07Z",
         "external_id": "r9bIny",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -38545,7 +39865,7 @@
       "discovery": {
         "discovered_at": "2026-12-24T14:51:07Z",
         "external_id": "0qnILd",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -38930,7 +40250,7 @@
       "discovery": {
         "discovered_at": "2026-12-29T15:47:04Z",
         "external_id": "IEEE.org/EMBS/NER/2027/Abstracts",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-30T15:11:23Z",
         "source_id": "openreview-active-venues",
         "source_name": "OpenReview active venues",
         "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
@@ -39942,7 +41262,7 @@
       "discovery": {
         "discovered_at": "2026-10-30T14:08:59Z",
         "external_id": "8c693d0461dc3b45",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -40023,7 +41343,7 @@
       "discovery": {
         "discovered_at": "2026-10-24T12:00:32Z",
         "external_id": "0xoIzo",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -40545,7 +41865,7 @@
       "discovery": {
         "discovered_at": "2026-12-04T15:57:46Z",
         "external_id": "3kjIky",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -40818,7 +42138,7 @@
       "discovery": {
         "discovered_at": "2026-10-30T14:08:59Z",
         "external_id": "3aDIGP",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -40971,7 +42291,7 @@
       "discovery": {
         "discovered_at": "2026-10-05T16:00:49Z",
         "external_id": "r2RIVj",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -41263,7 +42583,7 @@
       "discovery": {
         "discovered_at": "2026-12-21T16:52:12Z",
         "external_id": "ACM.org/TheWebConf/2027/Workshop/ATLAS",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "openreview-active-venues",
         "source_name": "OpenReview active venues",
         "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
@@ -41423,7 +42743,7 @@
       "discovery": {
         "discovered_at": "2026-10-05T16:00:49Z",
         "external_id": "r5KIJ4",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -41583,7 +42903,7 @@
       "discovery": {
         "discovered_at": "2026-12-22T14:59:37Z",
         "external_id": "aclweb.org/ACL/2027/Workshop/SIGHAN",
-        "last_seen_at": "2026-12-22T14:59:37Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "openreview-active-venues",
         "source_name": "OpenReview active venues",
         "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
@@ -41904,7 +43224,7 @@
       "discovery": {
         "discovered_at": "2026-10-29T14:20:04Z",
         "external_id": "58d203bf8a7e5dcd",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -42024,7 +43344,7 @@
       "discovery": {
         "discovered_at": "2026-12-04T15:57:46Z",
         "external_id": "pMkIJX",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -42297,7 +43617,7 @@
       "discovery": {
         "discovered_at": "2026-10-05T16:00:49Z",
         "external_id": "3X9ILN",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "hackclub-hackathons",
         "source_name": "Hack Club Hackathons",
         "source_url": "https://hackathons.hackclub.com/data"
@@ -42857,7 +44177,7 @@
       "discovery": {
         "discovered_at": "2026-12-16T02:56:46Z",
         "external_id": "coling-iccl.org/COLING/2027/Workshop/NLP4Ecology",
-        "last_seen_at": "2026-12-17T14:22:02Z",
+        "last_seen_at": "2026-12-30T15:11:23Z",
         "source_id": "openreview-active-venues",
         "source_name": "OpenReview active venues",
         "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
@@ -43057,7 +44377,7 @@
       "discovery": {
         "discovered_at": "2026-12-16T17:57:47Z",
         "external_id": "coling-iccl.org/COLING/2027/Workshop/SIGTYP",
-        "last_seen_at": "2026-12-16T17:57:47Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "openreview-active-venues",
         "source_name": "OpenReview active venues",
         "source_url": "https://docs.openreview.net/getting-started/objects-in-openreview/groups"
@@ -44174,7 +45494,7 @@
       "discovery": {
         "discovered_at": "2026-11-17T16:53:33Z",
         "external_id": "f1aa65fcc34f8a52",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
@@ -44254,7 +45574,7 @@
       "discovery": {
         "discovered_at": "2026-10-21T22:49:03Z",
         "external_id": "37f015965fbddcf0",
-        "last_seen_at": "2026-12-29T15:47:04Z",
+        "last_seen_at": "2026-12-31T15:17:23Z",
         "source_id": "confs-tech",
         "source_name": "confs.tech conference data",
         "source_url": "https://github.com/tech-conferences/conference-data"
