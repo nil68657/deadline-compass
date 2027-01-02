@@ -1,5 +1,5 @@
 {
-  "last_scan_at": "2027-01-01T15:49:21Z",
+  "last_scan_at": "2027-01-02T14:28:36Z",
   "quarantine": [
     {
       "count": 1,
@@ -12,8 +12,8 @@
       "candidates": 8,
       "error": "",
       "id": "openreview-active-venues",
-      "last_attempt_at": "2027-01-01T15:49:21Z",
-      "last_success_at": "2027-01-01T15:49:21Z",
+      "last_attempt_at": "2027-01-02T14:28:36Z",
+      "last_success_at": "2027-01-02T14:28:36Z",
       "name": "OpenReview active venues",
       "requests": 12,
       "status": "ok"
@@ -22,8 +22,8 @@
       "candidates": 0,
       "error": "",
       "id": "developers-events-cfps",
-      "last_attempt_at": "2027-01-01T15:49:21Z",
-      "last_success_at": "2027-01-01T15:49:21Z",
+      "last_attempt_at": "2027-01-02T14:28:36Z",
+      "last_success_at": "2027-01-02T14:28:36Z",
       "name": "developers.events CFP feed",
       "requests": 1,
       "status": "ok"
@@ -32,7 +32,7 @@
       "candidates": 0,
       "error": "HTTP 404",
       "id": "confs-tech",
-      "last_attempt_at": "2027-01-01T15:49:21Z",
+      "last_attempt_at": "2027-01-02T14:28:36Z",
       "last_success_at": "2026-12-31T15:17:23Z",
       "name": "confs.tech conference data",
       "requests": 2,
@@ -42,20 +42,20 @@
       "candidates": 16,
       "error": "",
       "id": "hackclub-hackathons",
-      "last_attempt_at": "2027-01-01T15:49:21Z",
-      "last_success_at": "2027-01-01T15:49:21Z",
+      "last_attempt_at": "2027-01-02T14:28:36Z",
+      "last_success_at": "2027-01-02T14:28:36Z",
       "name": "Hack Club Hackathons",
       "requests": 1,
       "status": "ok"
     }
   ],
   "summary": {
-    "added": 7,
+    "added": 0,
     "candidates_seen": 24,
-    "duplicates": 16,
+    "duplicates": 23,
     "quarantined": 1,
     "sources_attempted": 4,
     "sources_succeeded": 3,
-    "updated": 16
+    "updated": 23
   }
 }
